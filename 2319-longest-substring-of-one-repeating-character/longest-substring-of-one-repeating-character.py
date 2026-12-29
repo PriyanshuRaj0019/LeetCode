@@ -1,60 +1,70 @@
-from typing import List, Tuple
-
-
-# Node tuple: (pref_char, pref_len, suff_char, suff_len, best, length)
-Node = Tuple[str, int, str, int, int, int]
+from typing import List
 
 
 class Solution:
-    def longestRepeating(
-        self, s: str, queryCharacters: str, queryIndices: List[int]
-    ) -> List[int]:
-        n = len(s)
-        tree: List[Node] = [("", 0, "", 0, 0, 0)] * (4 * n)
 
-        def merge(a: Node, b: Node) -> Node:
-            a_pc, a_pl, a_sc, a_sl, a_best, a_len = a
-            b_pc, b_pl, b_sc, b_sl, b_best, b_len = b
+  def longestRepeating(
+      self, s: str, queryCharacters: str, queryIndices: List[int]
+  ) -> List[int]:
+    n = len(s)
+    size = 1
+    while size < n:
+      size <<= 1
 
-            best = a_best if a_best >= b_best else b_best
-            bridge = a_sl + b_pl if a_sc == b_pc else 0
-            if bridge > best:
-                best = bridge
+    # Segment node fields: [pref_ch, pref_len, suff_ch, suff_len, best, length]
+    pref_ch = [0] * (2 * size)
+    pref_len = [0] * (2 * size)
+    suff_ch = [0] * (2 * size)
+    suff_len = [0] * (2 * size)
+    best = [0] * (2 * size)
+    seg_len = [0] * (2 * size)
 
-            pref_char, pref_len = a_pc, a_pl
-            if a_pl == a_len and a_sc == b_pc:
-                pref_len += b_pl
+    def pull(node: int) -> None:
+      l, r = node << 1, (node << 1) | 1
+      seg_len[node] = seg_len[l] + seg_len[r]
 
-            suff_char, suff_len = b_sc, b_sl
-            if b_sl == b_len and a_sc == b_pc:
-                suff_len += a_sl
+      pref_ch[node] = pref_ch[l]
+      pref_len[node] = pref_len[l]
+      suff_ch[node] = suff_ch[r]
+      suff_len[node] = suff_len[r]
 
-            return (pref_char, pref_len, suff_char, suff_len, best, a_len + b_len)
+      cur_best = best[l] if best[l] >= best[r] else best[r]
+      if suff_ch[l] == pref_ch[r]:
+        bridge = suff_len[l] + pref_len[r]
+        if bridge > cur_best:
+          cur_best = bridge
+        if pref_len[l] == seg_len[l]:
+          pref_len[node] = seg_len[l] + pref_len[r]
+        if suff_len[r] == seg_len[r]:
+          suff_len[node] = seg_len[r] + suff_len[l]
+      best[node] = cur_best
 
-        def build(idx: int, l: int, r: int) -> None:
-            if l == r:
-                ch = s[l]
-                tree[idx] = (ch, 1, ch, 1, 1, 1)
-                return
-            mid = (l + r) // 2
-            build(idx * 2, l, mid)
-            build(idx * 2 + 1, mid + 1, r)
-            tree[idx] = merge(tree[idx * 2], tree[idx * 2 + 1])
+    chars = [ord(c) - 97 for c in s]
+    for i, ch in enumerate(chars):
+      idx = size + i
+      pref_ch[idx] = suff_ch[idx] = ch
+      pref_len[idx] = suff_len[idx] = best[idx] = seg_len[idx] = 1
 
-        def update(idx: int, l: int, r: int, pos: int, ch: str) -> None:
-            if l == r:
-                tree[idx] = (ch, 1, ch, 1, 1, 1)
-                return
-            mid = (l + r) // 2
-            if pos <= mid:
-                update(idx * 2, l, mid, pos, ch)
-            else:
-                update(idx * 2 + 1, mid + 1, r, pos, ch)
-            tree[idx] = merge(tree[idx * 2], tree[idx * 2 + 1])
+    for i in range(n, size):
+      idx = size + i
+      pref_ch[idx] = suff_ch[idx] = -1
+      seg_len[idx] = 1
 
-        build(1, 0, n - 1)
-        ans: List[int] = []
-        for ch, pos in zip(queryCharacters, queryIndices):
-            update(1, 0, n - 1, pos, ch)
-            ans.append(tree[1][4])
-        return ans
+    for node in range(size - 1, 0, -1):
+      pull(node)
+
+    ans = []
+    for idx_q, ch_q in zip(queryIndices, queryCharacters):
+      val = ord(ch_q) - 97
+      pos = size + idx_q
+      pref_ch[pos] = suff_ch[pos] = val
+      pref_len[pos] = suff_len[pos] = best[pos] = 1
+
+      pos >>= 1
+      while pos:
+        pull(pos)
+        pos >>= 1
+
+      ans.append(best[1])
+
+    return ans
