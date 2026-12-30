@@ -1,15 +1,15 @@
 class Solution:
     def minAddToMakeValid(self, s: str) -> int:
-        open_needed = 0      # Unmatched ')' needing '('
-        unmatched_open = 0   # Unmatched '(' needing ')'
-        
+        open_unmatched = 0
+        insertions = 0
+
         for ch in s:
-            if ch == '(':
-                unmatched_open += 1
-            else:  # ch == ')'
-                if unmatched_open > 0:
-                    unmatched_open -= 1
+            if ch == "(":
+                open_unmatched += 1
+            else:
+                if open_unmatched > 0:
+                    open_unmatched -= 1
                 else:
-                    open_needed += 1
-                    
-        return open_needed + unmatched_open
+                    insertions += 1
+
+        return insertions + open_unmatched
