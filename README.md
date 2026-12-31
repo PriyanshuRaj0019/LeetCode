@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1791-find-center-of-star-graph) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Shortest Path
