@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2073-time-needed-to-buy-tickets) |
+| [2097-valid-arrangement-of-pairs](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1791-find-center-of-star-graph) |
+| [2097-valid-arrangement-of-pairs](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Shortest Path
@@ -213,4 +215,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+## Depth-First Search
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
