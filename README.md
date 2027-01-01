@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2073-time-needed-to-buy-tickets) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1301-number-of-paths-with-max-score](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1301-number-of-paths-with-max-score) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/3286-find-a-safe-walk-through-a-grid) |
 ## Graph Theory
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0115-distinct-subsequences](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/0115-distinct-subsequences) |
 | [1301-number-of-paths-with-max-score](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1301-number-of-paths-with-max-score) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Bit Manipulation
