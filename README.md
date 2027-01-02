@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0636-exclusive-time-of-functions](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/0636-exclusive-time-of-functions) |
 | [0739-daily-temperatures](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/0739-daily-temperatures) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1441-build-an-array-with-stack-operations](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0115-distinct-subsequences](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/0115-distinct-subsequences) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1796-second-largest-digit-in-a-string](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
