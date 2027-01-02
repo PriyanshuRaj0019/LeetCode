@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0636-exclusive-time-of-functions](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/0636-exclusive-time-of-functions) |
 | [0739-daily-temperatures](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/0739-daily-temperatures) |
 | [1301-number-of-paths-with-max-score](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1301-number-of-paths-with-max-score) |
+| [1340-jump-game-v](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1340-jump-game-v) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1441-build-an-array-with-stack-operations](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1470-shuffle-the-array) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [1340-jump-game-v](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1340-jump-game-v) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0115-distinct-subsequences](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/0115-distinct-subsequences) |
 | [1301-number-of-paths-with-max-score](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1301-number-of-paths-with-max-score) |
+| [1340-jump-game-v](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/1340-jump-game-v) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
