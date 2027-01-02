@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/0002-add-two-numbers) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3525-find-x-value-of-array-ii](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/3525-find-x-value-of-array-ii) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/0002-add-two-numbers) |
 | [2074-reverse-nodes-in-even-length-groups](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/2074-reverse-nodes-in-even-length-groups) |
 ## Design
 |  |
@@ -244,4 +246,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/0278-first-bad-version) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/PriyanshuRaj0019/LeetCode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
